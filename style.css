@@ -1,0 +1,100 @@
+body {
+  background: antiquewhite;
+  font-family: "Playwrite DE SAS", cursive;
+  margin: 20px;
+}
+
+h1 {
+  font-weight: bold;
+}
+p {
+  color: black;
+}
+
+h2 {
+  text-align: center;
+}
+
+h3 {
+  text-align: center;
+}
+
+nav {
+  padding: 20px;
+  background-color: #faeb92;
+  border-radius: 20px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+nav ul a {
+  color: black;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+h1 {
+  text-align: center;
+}
+nav ul a:hover {
+  text-decoration: underline;
+}
+
+#about {
+  background-color: rgb(0, 0, 0);
+  color: white;
+  border: 20px dashed rgb(233, 226, 226);
+}
+#about p {
+  color: white;
+}
+
+/* select each section(div) with the id selector and give a different background color for each of the sections */
+#city {
+  background-color: rgb(185, 125, 13);
+  border: 100px solid black;
+}
+#sport {
+  background-color: rgb(255, 251, 0);
+  border: 100px double black;
+}
+div {
+  border-radius: 80px;
+  margin: 100px 20px;
+  padding: 20px;
+}
+#movie {
+  background-color: #9929ea;
+  border: 10px dashed black;
+  color: white;
+}
+#movie p {
+  color: white;
+}
+
+#book {
+  background-color: #ff5fcf;
+  border: 10px solid black;
+}
+#message {
+  background-color: #faeb92;
+  border: 10px dotted black;
+}
+#gallery {
+  background-color: #fa6781;
+}
+#gallery img {
+  width: 300px;
+  height: 200px;
+  border-radius: 20px;
+}
+#profile-pic {
+  width: 200px;
+  margin-left: 650px;
+  border-radius: 20px;
+}

@@ -1,0 +1,7 @@
+you have to download images for the other sections like
+- about me (add your picture)
+- my favorite sport
+- my favorite book
+- my favorite movie
+
+all these images should be in between the h2 and h3, after h2 before h3
